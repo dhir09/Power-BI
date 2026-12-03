@@ -20,9 +20,17 @@ KPI cards that are also slicers. Click a card to switch metric; the selected car
 
 ---
 
+## [Pebble & Pine — Board report](pebble-pine-board-report/)
+
+My Round 1 entry for the Power BI Dataviz World Championships: a brand review and a $145M investment plan to 2032, built around the Board's question "why is this the best plan?"
+
+[![Pebble & Pine cover](pebble-pine-board-report/images/00-cover.png)](pebble-pine-board-report/)
+
+---
+
 ## The common thread
 
-Both rest on one idea: **a DAX measure can return a string, and if that string is valid SVG prefixed with a data URI, setting the measure's data category to Image URL makes Power BI draw it.** Because it is a measure, it recalculates with filter context — so one design serves many values, and the graphic responds to slicers like any other number.
+The two SVG demos rest on one idea: **a DAX measure can return a string, and if that string is valid SVG prefixed with a data URI, setting the measure's data category to Image URL makes Power BI draw it.** Because it is a measure, it recalculates with filter context — so one design serves many values, and the graphic responds to slicers like any other number.
 
 The traps are shared too, and each write-up covers them in detail:
 
